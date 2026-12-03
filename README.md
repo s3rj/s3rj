@@ -1,6 +1,6 @@
 # Serj Sambros
 
-Senior Salesforce developer in Phoenix, AZ. Since 2021 the in-house developer behind a heavily customized Salesforce org (Sales Cloud, Experience Cloud portals, Certinia, twenty-plus connected systems), and its solution architect and technical lead in all but title. Salesforce Platform Developer II.
+Senior Salesforce developer in Phoenix, AZ. Since 2021 the in-house developer behind a heavily customized Salesforce org (Sales Cloud, Experience Cloud portals, Certinia, twenty-plus connected systems). Salesforce Platform Developer II.
 
 I build integrations that keep working at 2 a.m., Apex that is bulk-safe and tested, flows where flows hold up, and the DevOps around both. Most recently: the org's first Agentforce agent, in production since October 2026.
 
